@@ -1,0 +1,50 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Search Blood Group</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+</head>
+<body>
+
+<form method="post">
+    {% csrf_token %}
+    <label>Search Donor (Blood Group)</label>
+    <input type="text" name="blood_group" placeholder="A+, O-, AB+" required>
+    <button type="submit">Search</button>
+</form>
+
+<br><br>
+
+{% if d %}
+<table width="60%" border="1" align="center" cellspacing="0">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Age</th>
+        <th>City</th>
+        <th>State</th>
+        <th>Blood Group</th>
+        <th>Last Donate</th>
+        <th>Contact</th>
+    </tr>
+
+    {% for i in d %}
+    <tr>
+        <td>{{ i.donor_id }}</td>
+        <td>{{ i.name }}</td>
+        <td>{{ i.age }}</td>
+        <td>{{ i.city }}</td>
+        <td>{{ i.state }}</td>
+        <td>{{ i.blood_group }}</td>
+        <td>{{ i.last_donation }}</td>
+        <td>{{ i.contact }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% endif %}
+
+</body>
+</html>

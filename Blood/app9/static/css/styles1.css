@@ -1,0 +1,27 @@
+h1{
+    align-self: center;
+    color: red;
+    background-color: aliceblue;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+}
+div{
+    background-color: green;
+    color: black;
+    nav-right: auto;
+}
+nav a{
+    nav-right: auto;
+    text-align: center;
+    text-decoration: snow;
+    padding: 20px;
+    border-radius: 20px;
+    margin: 5px;
+}
+body{
+    background-image: url("../images/all-about-blood-donation.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}

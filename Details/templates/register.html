@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<form method="post">
+    {% csrf_token %}
+    <table align="center" width="50%" border="1" cellspacing="0">
+        <caption>Students details</caption>
+        <tr>
+            <th>name</th>
+            <th>{{ form.name }}</th>
+            <th>{{ form.name.errors }}</th>
+        </tr>
+        <tr>
+            <th>age</th>
+            <th>{{ form.age }}</th>
+            <th>{{ form.age.errors }}</th>
+        </tr>
+        <tr>
+            <th>phno</th>
+            <th>{{ form.phno }}</th>
+            <th>{{ form.phno.errors }}</th>
+        </tr>
+        <tr>
+            <th colspan="3"><input type="submit" value="submit"></th>
+        </tr>
+
+    </table>
+</form>
+
+</body>
+</html>

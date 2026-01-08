@@ -1,0 +1,18 @@
+h1{
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: darkgreen;
+    background-color: aliceblue;
+}
+button{
+    background-color: aliceblue;
+    color: maroon;
+    border-radius: 5px;
+    border-block: 5px solid aliceblue;
+    border: 2px solid gray;
+}
+button:hover{
+    background-color: orangered;
+    padding: 5px;
+}

@@ -1,0 +1,28 @@
+table{
+    align-items: center;
+    width: 70%;
+    color: maroon;
+    text-decoration: green;
+}
+caption{
+    text-align: center;
+    background-color: maroon;
+    color: green;
+    background-size: 10px 10px;
+}
+button{
+    background-color: antiquewhite;
+    color: rebeccapurple;
+    cursor: pointer;
+    border: 1px solid orangered;
+}
+button:hover{
+    background-color: antiquewhite;
+}
+input{
+    background-color: orangered;
+    cursor: pointer;
+    border: 1px solid black;
+    border-radius: 5px;
+
+}

@@ -1,0 +1,24 @@
+table{
+    border: 1px solid black;
+    width: 70%;
+    margin: auto;
+    margin-block: 5px;
+    margin-bottom: 1px;
+    align-items: center;
+}
+button{
+    border: 1px solid black;
+    width: 10%;
+    padding: 10px;
+    color: aqua;
+    cursor: pointer;
+    background-color: orangered;
+}
+button:hover{
+    background-color: blue;
+}
+h1{
+    text-align: center;
+    color: green;
+    background-color: aqua;
+}

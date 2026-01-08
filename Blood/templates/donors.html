@@ -1,0 +1,49 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="{% static 'css/styles4.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+<table align="center" width="40%" border="1" cellspacing="0">
+    <caption>Donors List</caption>
+    <tr>
+        <th>Id</th>
+        <th>Donor Name</th>
+        <th>Age</th>
+        <th>City</th>
+        <th>State</th>
+        <th>Blood group</th>
+        <th>Last donate</th>
+        <th>Contact</th>
+        <th colspan="2">Action</th>
+    </tr>
+
+    {% for i in f %}
+    <tr>
+        <td>{{ i.donor_id }}</td>
+        <td>{{ i.name }}</td>
+        <td>{{ i.age }}</td>
+        <td>{{ i.city }}</td>
+        <td>{{ i.state }}</td>
+        <td>{{ i.blood_group }}</td>
+        <td>{{ i.last_donation }}</td>
+        <td>{{ i.contact }}</td>
+        <td><a href="{% url 'update' i.donor_id %}">Update</a> </td>
+        <td><form action="{% url 'delete' i.donor_id %}" method="post">
+                {% csrf_token %}
+                 <i class="fa-sharp fa-solid fa-trash"><button type="submit">Delete</button></i>
+            </form>
+        </td>
+
+    </tr>
+    {% endfor %}
+</table>
+
+
+</body>
+</html>
+

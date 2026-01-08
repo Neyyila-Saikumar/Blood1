@@ -1,0 +1,22 @@
+h1{
+    text-align: center;
+    color: orangered;
+    background-color: aliceblue;
+    border: 3px solid black;
+    border-radius: 5px;
+}
+button{
+    cursor: pointer;
+    color: blue;
+    border: 3px solid blue;
+    border-radius: 5px 5px ;
+}
+button:hover{
+    background-color: orangered;
+}
+table{
+    border-collapse: collapse;
+    width: 100%;
+    background-color: aliceblue;
+    color: blue;
+}

@@ -1,0 +1,31 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="{% static 'css/styles1.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+<marquee><h1 align="center">Blood Donor System &emsp;&emsp;&emsp;Blood Donor System  &emsp; &emsp;&emsp;Blood Donor System</h1></marquee>
+<div>
+    <nav>
+         <a href="{% url 'home' %}"><i class="fa-solid fa-house">Home</i></a>
+     &emsp;&emsp;&emsp;<a href="{% url 'donor_reg' %}"><i class="fa-sharp fa-solid fa-registered">Donor register</i></a>
+     &emsp;&emsp;&emsp;<a href="{% url 'donors_list' %}"><i class="fa-solid fa-table-list">Donors List</i></a>
+    &emsp;&emsp;&emsp;<a href="{% url 'donor_req' %}"><i class="fa-sharp fa-solid fa-code-pull-request">Donors Request</i></a>
+    &emsp;&emsp;&emsp;<a href="{% url 'request_list' %}"><i class="fa-solid fa-list-dropdown">Requests List</i></a>
+     &emsp;&emsp;&emsp;<a href="{% url 'search' %}"><i class="fa-jelly-fill fa-regular fa-magnifying-glass">Search</i></a>
+    </nav>
+</div><br><br><br><br>
+<p>
+    Blood donation is a voluntary and life-saving act in<br>
+    which a healthy person donates blood to help patients in need. <br>
+    Donated blood is used during surgeries, accidents,<br>
+    childbirth complications, and for patients suffering from anemia,<br>
+    cancer, or blood disorders. A single unit of blood can save<br>
+    multiple lives, making blood donation a vital social responsibility.
+</p>
+</body>
+</html>
